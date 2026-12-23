@@ -4,597 +4,339 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f8d9e6">
-<title>Our Little Love Story — Penelope 💗</title>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<title>Merry Christmas, Baby! 🎄</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Sacramento&display=swap');
+
 :root {
-  --pink: #e8a0bd;
-  --rose: #c85d8c;
-  --deep: #743c55;
-  --paper: #fffaf4;
-  --paper-dark: #f5e9df;
-  --ink: #704b59;
+  --pink: #f5b9cc;
+  --dark-pink: #bd526f;
+  --light-pink: #fff0f4;
+  --cream: #fffaf3;
+  --green: #557d5d;
+  --text: #754653;
 }
 
 * {
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  color: var(--ink);
-  font-family: "DM Sans", sans-serif;
-  background:
-    radial-gradient(ellipse at top, #fff8fc, transparent 55%),
-    linear-gradient(145deg, #fbe7f0, #f3cddd, #fcecf3);
+  background: var(--light-pink);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
   overflow-x: hidden;
 }
 
-button {
-  font: inherit;
-}
-
-button:focus-visible {
-  outline: 3px solid #c85d8c;
-  outline-offset: 4px;
-}
-
-/* Background decorations */
-
-.background-flowers {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 0;
-}
-
-.flower {
-  position: absolute;
-  color: #d77da4;
-  opacity: .18;
-  animation: flower-float 12s ease-in-out infinite alternate;
-}
-
-.flower:nth-child(1) {
-  top: 8%;
-  left: 5%;
-  font-size: 65px;
-}
-
-.flower:nth-child(2) {
-  top: 25%;
-  right: 6%;
-  font-size: 48px;
-  animation-delay: -3s;
-}
-
-.flower:nth-child(3) {
-  bottom: 12%;
-  left: 9%;
-  font-size: 80px;
-  animation-delay: -5s;
-}
-
-.flower:nth-child(4) {
-  bottom: 18%;
-  right: 8%;
-  font-size: 55px;
-  animation-delay: -2s;
-}
-
-@keyframes flower-float {
-  from {
-    transform: translateY(-10px) rotate(-10deg);
-  }
-
-  to {
-    transform: translateY(18px) rotate(12deg);
-  }
-}
-
-/* Intro */
-
-.intro {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 40px 20px;
-  text-align: center;
+/* CHRISTMAS BANNER - FULL IMAGE VISIBLE */
+.hero {
   position: relative;
-  z-index: 1;
+  width: 100%;
+  background: #f9dce6;
+  text-align: center;
+  overflow: hidden;
 }
 
-.intro-small {
-  text-transform: uppercase;
-  letter-spacing: .25em;
-  font-size: .7rem;
-  color: #a65a7c;
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* HERO CAPTION */
+.hero-caption {
+  padding: 25px 15px 45px;
+  background: linear-gradient(#f9dce6, #fff0f4);
+}
+
+.hero-caption h1 {
+  font: 60px 'Sacramento', cursive;
+  color: var(--dark-pink);
+}
+
+.hero-caption p {
+  font-size: 13px;
+  margin: 8px 0 20px;
+}
+
+/* BUTTON */
+button {
+  border: 0;
+  cursor: pointer;
+  border-radius: 30px;
+  background: #d95f83;
+  color: white;
+  padding: 13px 25px;
+  font-size: 14px;
+  box-shadow: 0 5px 15px #d99bad;
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  background: #bd526f;
+}
+
+/* GENERAL SECTIONS */
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+  background: #fffaf5;
+}
+
+.eyebrow {
+  color: #b86a82;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font: 42px 'Playfair Display', serif;
+  color: #b84f70;
   margin-bottom: 15px;
 }
 
-.intro h1 {
-  font-family: "Great Vibes", cursive;
-  font-weight: 400;
-  font-size: clamp(4rem, 13vw, 7.5rem);
-  line-height: .95;
-  color: #c85d8c;
-  margin: 0;
-  text-shadow: 0 8px 25px #d982a933;
+.description {
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: auto;
 }
 
-.intro-subtitle {
-  font-family: "Playfair Display", serif;
-  font-style: italic;
-  font-size: clamp(1rem, 3vw, 1.3rem);
-  margin: 22px 0;
-  color: #87556d;
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 900px;
+  margin: 40px auto 0;
 }
 
-.intro-heart {
-  font-size: 2.5rem;
-  margin-bottom: 18px;
-  animation: heartbeat 2s ease-in-out infinite;
+.photo {
+  padding: 10px 10px 15px;
+  background: white;
+  border: 2px solid #f5c3d1;
+  border-radius: 9px;
+  box-shadow: 0 7px 18px #eac8d1;
+  transform: rotate(var(--tilt));
+  transition: .3s;
+  cursor: pointer;
 }
 
-@keyframes heartbeat {
+.photo:hover {
+  transform: rotate(0) scale(1.04);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.photo p {
+  font: 23px 'Sacramento', cursive;
+  color: #bd6681;
+  margin-top: 9px;
+}
+
+/* LOVE LETTER */
+.letter-section {
+  background: #f9e1e9;
+}
+
+.letter {
+  max-width: 680px;
+  margin: 35px auto 0;
+  padding: 40px;
+  text-align: left;
+  background: #fffaf3;
+  border: 5px double #e9a9bb;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px #e5bdca;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.letter h3 {
+  font: 39px 'Sacramento', cursive;
+  color: #bd526f;
+  margin-bottom: 12px;
+}
+
+.signature {
+  text-align: right;
+  font: 32px 'Sacramento', cursive;
+  color: #bd526f;
+  margin-top: 20px;
+}
+
+/* GIFT SECTION */
+.gift-section {
+  background: #fffaf5;
+}
+
+.gift {
+  font-size: 95px;
+  cursor: pointer;
+  display: inline-block;
+  animation: bounce 2s infinite;
+  margin: 25px;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+
   50% {
-    transform: scale(1.15);
+    transform: translateY(-12px) rotate(4deg);
   }
 }
 
-.open-book-btn {
-  margin-top: 25px;
-  padding: 14px 25px;
-  border: 1px solid #d88bad;
-  border-radius: 999px;
-  color: white;
-  background: linear-gradient(135deg, #e7a1bd, #c85d8c);
-  box-shadow: 0 12px 30px #c85d8c35;
-  cursor: pointer;
-  transition: .3s;
-}
-
-.open-book-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 35px #c85d8c45;
-}
-
-.intro-note {
-  font-size: .8rem;
-  color: #a7778d;
-  margin-top: 15px;
-}
-
-/* Book area */
-
-.book-section {
-  position: relative;
-  z-index: 1;
-  padding: 35px 15px 90px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.book-heading {
-  text-align: center;
-  margin-bottom: 25px;
-}
-
-.book-heading p {
-  font-size: .7rem;
-  letter-spacing: .22em;
-  text-transform: uppercase;
-  color: #a65a7c;
-}
-
-.book-heading h2 {
-  font-family: "Great Vibes", cursive;
-  font-size: clamp(2.8rem, 8vw, 4.5rem);
-  font-weight: 400;
-  color: #c85d8c;
-  margin: 0;
-}
-
-/* Book frame */
-
-.book {
-  width: min(900px, 96vw);
-  height: 580px;
-  position: relative;
-  perspective: 2200px;
-  filter: drop-shadow(0 25px 35px #8e4b6828);
-}
-
-.book-inner {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  border-radius: 8px 18px 18px 8px;
-  background: #e8c9d5;
-  padding: 12px;
-  box-shadow:
-    inset 5px 0 8px #8c4d6920,
-    0 4px 0 #d8b5c4;
-}
-
-/* Pages */
-
-.page {
-  position: absolute;
-  top: 12px;
-  bottom: 12px;
-  left: 12px;
-  right: 12px;
-  border-radius: 5px 12px 12px 5px;
-  background:
-    linear-gradient(90deg, #e9d9cc 0%, #fffaf4 4%, #fffaf4 96%, #eadccf 100%);
-  padding: clamp(24px, 5vw, 55px);
-  overflow: hidden;
+#surprise {
   display: none;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-  transform-origin: left center;
+  max-width: 450px;
+  margin: 25px auto 0;
+  padding: 25px;
+  border-radius: 15px;
+  background: #ffe4ec;
+  line-height: 1.8;
+  animation: appear .6s ease;
 }
 
-.page.active {
-  display: flex;
-  animation: page-appear .45s ease both;
-}
-
-@keyframes page-appear {
+@keyframes appear {
   from {
-    opacity: .3;
-    transform: rotateY(-8deg);
+    opacity: 0;
+    transform: scale(.8);
   }
 
   to {
     opacity: 1;
-    transform: rotateY(0);
+    transform: scale(1);
   }
 }
 
-.page::before {
-  content: "";
-  position: absolute;
-  inset: 18px;
-  border: 1px solid #e8cbd6;
-  border-radius: 4px;
-  pointer-events: none;
-}
-
-.page-content {
-  position: relative;
-  z-index: 1;
-  max-width: 650px;
-  width: 100%;
-  margin: auto;
-}
-
-.page-number {
-  position: absolute;
-  bottom: 25px;
-  left: 0;
-  right: 0;
-  text-align: center;
-  font-family: "Playfair Display", serif;
-  font-size: .8rem;
-  color: #b78b9d;
-}
-
-.chapter-label {
-  text-transform: uppercase;
-  letter-spacing: .2em;
-  font-size: .65rem;
-  color: #b36c8b;
-  margin-bottom: 18px;
-}
-
-.page h3 {
-  font-family: "Great Vibes", cursive;
-  font-size: clamp(2.8rem, 7vw, 4.5rem);
-  line-height: 1;
-  color: #c85d8c;
-  font-weight: 400;
-  margin: 10px 0 22px;
-}
-
-.page p {
-  font-family: "Playfair Display", serif;
-  font-size: clamp(.92rem, 2vw, 1.08rem);
-  line-height: 1.9;
-  color: #765365;
-  margin: 12px auto;
-}
-
-.page .small-script {
-  font-family: "Great Vibes", cursive;
-  font-size: 2.1rem;
-  color: #c85d8c;
-}
-
-.page-divider {
-  width: 100px;
-  height: 1px;
-  background: #dfb2c5;
-  margin: 22px auto;
-  position: relative;
-}
-
-.page-divider::after {
-  content: "♥";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  background: var(--paper);
-  color: #d17a9e;
-  padding: 0 12px;
-  font-size: .9rem;
-}
-
-/* Cover */
-
-.cover-page {
-  background:
-    radial-gradient(circle at center, #f8dce8 0%, #efc3d6 65%, #e2a9c2 100%);
-  color: white;
-}
-
-.cover-page::before {
-  border: 2px solid #ffffff80;
-  inset: 25px;
-}
-
-.cover-page h3 {
-  color: #fffafc;
-  font-size: clamp(3.5rem, 9vw, 6rem);
-  text-shadow: 0 5px 20px #9b456b35;
-}
-
-.cover-page p {
-  color: #fff7fb;
-}
-
-.cover-decoration {
-  font-size: 2.2rem;
-  margin-bottom: 18px;
-}
-
-/* Dedication */
-
-.dedication {
-  font-style: italic;
-}
-
-/* Letter */
-
-.letter-text {
-  text-align: left;
-  max-width: 590px;
-}
-
-.letter-text p {
-  font-size: clamp(.85rem, 1.8vw, 1rem);
-  margin: 8px 0;
-}
-
-.letter-signature {
-  text-align: right;
-  font-family: "Great Vibes", cursive;
-  color: #c85d8c;
-  font-size: 2rem;
-  margin-top: 18px;
-}
-
-/* Memory pages */
-
-.memory-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-  margin-top: 15px;
-}
-
-.memory-photo {
-  height: 160px;
-  padding: 7px;
-  background: white;
-  box-shadow: 0 5px 15px #8f536b18;
-  transform: rotate(-2deg);
-}
-
-.memory-photo:nth-child(even) {
-  transform: rotate(2deg);
-}
-
-.memory-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.memory-caption {
-  font-family: "Great Vibes", cursive !important;
-  font-size: 1.6rem !important;
-  color: #c85d8c !important;
-}
-
-/* Final page */
-
-.final-page {
-  background:
-    radial-gradient(circle at center, #fffaf4 0%, #fbe9f0 100%);
-}
-
-.final-page h3 {
-  font-size: clamp(3rem, 8vw, 5rem);
-}
-
-/* Book navigation */
-
-.book-controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 22px;
-  margin-top: 28px;
-}
-
-.nav-btn {
-  border: 1px solid #d9a2ba;
-  background: #fffafc;
-  color: #a95279;
-  padding: 11px 20px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: .25s;
-}
-
-.nav-btn:hover:not(:disabled) {
-  background: #f8dce8;
-  transform: translateY(-2px);
-}
-
-.nav-btn:disabled {
-  opacity: .35;
-  cursor: not-allowed;
-}
-
-.page-counter {
-  font-family: "Playfair Display", serif;
-  color: #a66a83;
-  font-size: .9rem;
-  min-width: 75px;
+/* FOOTER */
+.footer {
+  background: #f6d5df;
+  padding: 45px 20px;
   text-align: center;
 }
 
-.book-hint {
-  text-align: center;
-  color: #a7778d;
-  font-size: .8rem;
-  margin-top: 18px;
+.footer .bears {
+  font-size: 55px;
+  margin-bottom: 10px;
 }
 
-/* Music */
-
-.music-control {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 10;
-  border: 1px solid #efb6ce;
-  border-radius: 999px;
-  background: #fffafc;
-  color: #a84f78;
-  padding: 12px 17px;
-  box-shadow: 0 8px 24px #9d547326;
-  cursor: pointer;
-  transition: .25s;
+.footer h2 {
+  font: 42px 'Sacramento', cursive;
 }
 
-.music-control:hover {
-  transform: translateY(-3px);
-  background: #fff0f6;
+.footer p {
+  font-size: 12px;
+  margin-top: 8px;
 }
 
-/* Hearts */
-
-.floating-heart {
+/* FLOATING DECORATIONS */
+.floating {
   position: fixed;
   bottom: -30px;
-  z-index: 5;
+  z-index: 20;
   pointer-events: none;
-  animation: heart-rise linear forwards;
+  animation: floatUp linear forwards;
 }
 
-@keyframes heart-rise {
-  0% {
-    transform: translateY(0) rotate(0);
-    opacity: 0;
-  }
-
-  15% {
-    opacity: .8;
-  }
-
-  100% {
-    transform: translateY(-110vh) rotate(35deg);
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
     opacity: 0;
   }
 }
 
-/* Responsive */
+/* PHOTO VIEWER */
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #321923e8;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  cursor: pointer;
+}
 
+.viewer img {
+  max-width: 95%;
+  max-height: 90vh;
+  border: 8px solid white;
+  border-radius: 10px;
+}
+
+/* TABLET AND MOBILE */
 @media(max-width:650px) {
-  .book {
-    height: 650px;
+
+  .hero img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
   }
 
-  .page {
-    padding: 30px 25px;
+  .hero-caption h1 {
+    font-size: 45px;
   }
 
-  .memory-photo {
-    height: 125px;
+  .photos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
   }
 
-  .book-inner {
-    padding: 7px;
+  h2 {
+    font-size: 32px;
   }
 
-  .page {
-    top: 7px;
-    bottom: 7px;
-    left: 7px;
-    right: 7px;
+  .letter {
+    padding: 25px 20px;
   }
 
-  .book-controls {
-    gap: 12px;
-  }
-
-  .nav-btn {
-    padding: 10px 15px;
-    font-size: .85rem;
+  section {
+    padding: 55px 15px;
   }
 }
 
 @media(max-width:380px) {
-  .book {
-    height: 700px;
+
+  .photos {
+    grid-template-columns: 1fr;
+    max-width: 270px;
   }
 
-  .memory-photo {
-    height: 105px;
-  }
-
-  .page p {
-    line-height: 1.7;
+  .hero-caption h1 {
+    font-size: 39px;
   }
 }
 
-@media(prefers-reduced-motion:reduce) {
+/* ACCESSIBILITY */
+@media(prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: .01ms !important;
+    animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
     scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
 </style>
@@ -602,536 +344,216 @@ button:focus-visible {
 
 <body>
 
-<div class="background-flowers">
-  <span class="flower">✿</span>
-  <span class="flower">❀</span>
-  <span class="flower">✾</span>
-  <span class="flower">❁</span>
-</div>
+<!-- CHRISTMAS BANNER -->
+<header class="hero">
 
-<!-- Opening screen -->
-<section class="intro">
+  <img src="bubududud.png"
+       alt="Bubu and Dudu Christmas Wonderland">
 
-  <div class="intro-heart">💗</div>
+  <div class="hero-caption">
+    <h1>Merry Christmas, Baby! ♡</h1>
 
-  <div class="intro-small">
-    A birthday story written with love
+    <button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+      Explore Our Memories ♡
+    </button>
   </div>
 
-  <h1>For Penelope</h1>
+</header>
 
-  <p class="intro-subtitle">
-    Our Little Love Story
+<!-- PHOTO GALLERY -->
+<section class="gallery" id="gallery">
+
+  <div class="eyebrow">OUR LITTLE CHRISTMAS WORLD</div>
+
+  <h2>Our Christmas Memories ♡</h2>
+
+  <p class="description">
+    Every picture tells a story. And my favorite stories
+    are the ones that have you in them.
   </p>
 
-  <p>
-    A little book filled with love,<br>
-    memories, and wishes just for you.
-  </p>
+  <div class="photos">
 
-  <button class="open-book-btn" onclick="openBook()">
-    Open your birthday book 📖
-  </button>
+        <div class="photo" style="--tilt:-3deg">
+        <img src="5.jpg" alt="Our memory one">
+    
+        </div>
 
-  <div class="intro-note">
-    Written especially for you, by Ron
+        <div class="photo" style="--tilt:2deg">
+        <img src="3.jpg" alt="Our memory two">
+        
+        </div>
+
+        <div class="photo" style="--tilt:-2deg">
+        <img src="2.jpg" alt="Our memory three">
+        
+        </div>
+
+        <div class="photo" style="--tilt:2deg">
+        <img src="6.jpg" alt="Our memory four">
+        
+        </div>
+
+        <div class="photo" style="--tilt:-2deg">
+        <img src="4.jpg" alt="Our memory five">
+        
+        </div>
+
+        <div class="photo" style="--tilt:3deg">
+        <img src="1.jpg" alt="Our memory six">
+        
+        </div>
+
   </div>
-
 </section>
 
-<!-- Storybook -->
-<section class="book-section" id="storybook">
+<!-- LOVE LETTER -->
+<section class="letter-section">
 
-  <div class="book-heading">
-    <p>Turn the pages of our story</p>
-    <h2>My favorite chapters</h2>
+  <div class="eyebrow">A LITTLE LETTER FROM MY HEART</div>
+
+  <h2>A Christmas Letter For You ♡</h2>
+
+  <div class="letter">
+
+    <h3>To my baby, ♡</h3>
+
+    <p>
+      Merry Christmas, my baby!
+      <br><br>
+
+      Thank you for being part of my life, for making me smile,
+      and for always being by my side. You are my favorite gift,
+      not just this Christmas but every single day.
+      <br><br>
+
+      I hope we can create more memories together, through
+      every season and every chapter of our story.
+      <br><br>
+
+      I may not always know how to express everything I feel,
+      but I hope you always remember how much you mean to me.
+      You make my world a little brighter and my heart a lot happier.
+      <br><br>
+
+      I love you so much, Baby. I hope this Christmas brings
+      you as much happiness as you bring into my life.
+    </p>
+
+    <div class="signature">Forever yours, ♡</div>
+
   </div>
+</section>
 
-  <div class="book">
+<!-- INTERACTIVE GIFT -->
+<section class="gift-section">
 
-    <div class="book-inner">
+  <div class="eyebrow">ONE MORE LITTLE SURPRISE</div>
 
-      <!-- Page 1: Cover -->
-      <article class="page cover-page active">
+  <h2>For You, My Baby! 🎁</h2>
 
-        <div class="page-content">
+  <p class="description">
+    I have one more little gift for you. Tap the present!
+  </p>
 
-          <div class="cover-decoration">✿ ❀ ✿</div>
+  <div class="gift" onclick="openGift()">🎁</div>
 
-          <h3>Our Little<br>Love Story</h3>
+  <div id="surprise">
 
-          <p>
-            A book about my favorite person
-          </p>
+    <h2 style="font-size:30px">I LOVE YOU! 💗</h2>
 
-          <div class="page-divider"></div>
+    <p>
+      If I could make one Christmas wish, it would be to spend
+      many more Christmases with you. You're my favorite person,
+      my sweetest blessing, and my always. ♡
+    </p>
 
-          <p class="small-script">
-            For Penelope, with love
-          </p>
-
-          <p>
-            Written by Ron · November 22, 2026
-          </p>
-
-        </div>
-
-        <div class="page-number">♡</div>
-
-      </article>
-
-      <!-- Page 2: Dedication -->
-      <article class="page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            The dedication
-          </div>
-
-          <h3>To my Baby</h3>
-
-          <div class="page-divider"></div>
-
-          <p class="dedication">
-            This little book belongs to the girl
-            who makes my ordinary days feel
-            like the most beautiful stories.
-          </p>
-
-          <p class="dedication">
-            To the girl whose smile I could
-            look at a thousand times,
-            whose happiness means so much to me,
-            and whose heart I hope to cherish
-            for a very long time.
-          </p>
-
-          <p class="small-script">
-            This story is yours. 💗
-          </p>
-
-        </div>
-
-        <div class="page-number">1</div>
-
-      </article>
-
-      <!-- Page 3: Birthday chapter -->
-      <article class="page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            Chapter one
-          </div>
-
-          <h3>The day you were born</h3>
-
-          <div class="page-divider"></div>
-
-          <p>
-            Today is a very special day,
-            because the world welcomed someone
-            who would one day mean so much to me.
-          </p>
-
-          <p>
-            Happy Birthday, Penelope.
-            I hope your day is filled with
-            laughter, sweet surprises,
-            warm hugs, and everything
-            that makes your heart happy.
-          </p>
-
-          <p>
-            You deserve a beautiful life
-            and a thousand wonderful chapters
-            still waiting to be written.
-          </p>
-
-          <p class="small-script">
-            I'm so happy you were born.
-          </p>
-
-        </div>
-
-        <div class="page-number">2</div>
-
-      </article>
-
-      <!-- Page 4: Love letter -->
-      <article class="page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            Chapter two
-          </div>
-
-          <h3>A letter from my heart</h3>
-
-          <div class="letter-text">
-
-            <p>Happy Birthday, my Baby. ❤️</p>
-
-            <p>
-              I hope today reminds you how special
-              you are and how lucky I am to have
-              you in my life.
-            </p>
-
-            <p>
-              Thank you for being yourself,
-              for making me smile, and for making
-              even the simplest moments special.
-              I'm so grateful to have you.
-            </p>
-
-            <p>
-              I know we won't always have perfect
-              days, but I'll always do my best
-              to love you, support you,
-              and make you happy.
-            </p>
-
-            <p>
-              I wish to celebrate many more
-              birthdays with you and make
-              more beautiful memories together.
-            </p>
-
-            <div class="letter-signature">
-              Forever yours, Ron ❤️
-            </div>
-
-          </div>
-
-        </div>
-
-        <div class="page-number">3</div>
-
-      </article>
-
-      <!-- Page 5: Memory photos -->
-      <article class="page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            Chapter three
-          </div>
-
-          <h3>Little pieces of us</h3>
-
-          <p>
-            Some moments are too precious
-            to be forgotten.
-          </p>
-
-          <div class="memory-grid">
-
-            <div class="memory-photo">
-              <img src="cod1.jpg" alt="Our memory one">
-            </div>
-
-            <div class="memory-photo">
-              <img src="cod2.jpg" alt="Our memory two">
-            </div>
-
-            <div class="memory-photo">
-              <img src="cod3.jpg" alt="Our memory three">
-            </div>
-
-            <div class="memory-photo">
-              <img src="cod4.jpg" alt="Our memory four">
-            </div>
-
-          </div>
-
-          <p class="memory-caption">
-            More memories to come…
-          </p>
-
-        </div>
-
-        <div class="page-number">4</div>
-
-      </article>
-
-      <!-- Page 6: Future -->
-      <article class="page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            Chapter four
-          </div>
-
-          <h3>Pages we haven't written</h3>
-
-          <div class="page-divider"></div>
-
-          <p>
-            There are still so many places
-            we haven't seen, so many pictures
-            we haven't taken, and so many
-            little moments waiting for us.
-          </p>
-
-          <p>
-            I look forward to the quiet days,
-            the silly laughs, the adventures,
-            and the memories we'll make
-            along the way.
-          </p>
-
-          <p>
-            If life were a book,
-            one of my favorite parts
-            would always be the chapters
-            where I get to be with you.
-          </p>
-
-          <p class="small-script">
-            Our story is still being written.
-          </p>
-
-        </div>
-
-        <div class="page-number">5</div>
-
-      </article>
-
-      <!-- Page 7: Final birthday wish -->
-      <article class="page final-page">
-
-        <div class="page-content">
-
-          <div class="chapter-label">
-            The final chapter
-          </div>
-
-          <div class="cover-decoration">🎂 💗</div>
-
-          <h3>Happy Birthday,<br>my favorite person</h3>
-
-          <div class="page-divider"></div>
-
-          <p>
-            May this new chapter of your life
-            be filled with happiness,
-            beautiful dreams, and endless love.
-          </p>
-
-          <p>
-            Keep being the wonderful girl
-            you are. Keep smiling,
-            keep dreaming, and never forget
-            how loved you are.
-          </p>
-
-          <p class="small-script">
-            I love you so much, Baby.
-          </p>
-
-          <p>
-            With all my love,<br>
-            <strong>Ron</strong>
-          </p>
-
-          <button class="open-book-btn" onclick="sendHearts()">
-            A thousand hearts for you 💞
-          </button>
-
-        </div>
-
-        <div class="page-number">♡</div>
-
-      </article>
-
+    <div style="font-size:45px;margin-top:12px">
+      🐻‍❄️💕🐻
     </div>
 
   </div>
-
-  <!-- Book buttons -->
-  <div class="book-controls">
-
-    <button class="nav-btn" id="prevBtn" onclick="changePage(-1)" disabled>
-      ← Previous
-    </button>
-
-    <div class="page-counter" id="pageCounter">
-      Cover
-    </div>
-
-    <button class="nav-btn" id="nextBtn" onclick="changePage(1)">
-      Next →
-    </button>
-
-  </div>
-
-  <p class="book-hint">
-    Turn the pages to read your birthday story 📖
-  </p>
-
 </section>
 
-<footer style="position:relative;z-index:1;text-align:center;padding:30px 20px 50px;color:#a76b83;font-size:.85rem;">
-  A little book made with love by Ron, just for Penelope. 💗
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="bears">🐻💕🐻‍❄️</div>
+
+  <h2>You're my favorite story.</h2>
+
 </footer>
 
-<!-- Hidden background music -->
-<audio id="birthdayMusic" loop preload="auto">
-  <source src="Taylor Swift - Lover (Official Music Video)(MP3_160K).mp3" type="audio/mpeg">
-</audio>
-
-<button class="music-control" id="musicButton" onclick="toggleMusic()">
-  ♫ Play Lover
-</button>
+<!-- IMAGE VIEWER -->
+<div class="viewer" id="viewer" onclick="closeViewer()">
+  <img id="largePhoto" alt="Enlarged memory">
+</div>
 
 <script>
 
-// Book page navigation
-const pages = document.querySelectorAll('.page');
-const prevBtn = document.getElementById('prevBtn');
-const nextBtn = document.getElementById('nextBtn');
-const pageCounter = document.getElementById('pageCounter');
+// FLOATING HEARTS AND SNOWFLAKES
+function createDecoration() {
 
-let currentPage = 0;
+  const item = document.createElement('div');
 
-function updateBook() {
+  item.className = 'floating';
 
-  pages.forEach((page, index) => {
-    page.classList.toggle('active', index === currentPage);
+  const decorations = ['♡', '♥', '❄', '✧', '❅'];
+
+  item.textContent =
+    decorations[Math.floor(Math.random() * decorations.length)];
+
+  item.style.left = Math.random() * 100 + 'vw';
+
+  item.style.color =
+    Math.random() > .5 ? '#d87998' : '#ffffff';
+
+  item.style.fontSize =
+    (14 + Math.random() * 17) + 'px';
+
+  item.style.animationDuration =
+    (5 + Math.random() * 6) + 's';
+
+  document.body.appendChild(item);
+
+  setTimeout(() => item.remove(), 11000);
+}
+
+setInterval(createDecoration, 500);
+
+
+// OPEN CHRISTMAS GIFT
+function openGift() {
+
+  const surprise = document.getElementById('surprise');
+
+  surprise.style.display = 'block';
+
+  surprise.scrollIntoView({
+    behavior: 'smooth',
+    block: 'center'
+  });
+}
+
+
+// ENLARGE GALLERY PHOTOS
+document.querySelectorAll('.photo img').forEach(photo => {
+
+  photo.addEventListener('click', () => {
+
+    document.getElementById('largePhoto').src = photo.src;
+
+    document.getElementById('viewer').style.display = 'flex';
+
   });
 
-  prevBtn.disabled = currentPage === 0;
-  nextBtn.disabled = currentPage === pages.length - 1;
-
-  if (currentPage === 0) {
-    pageCounter.textContent = 'Cover';
-  } else if (currentPage === pages.length - 1) {
-    pageCounter.textContent = 'The End';
-  } else {
-    pageCounter.textContent =
-      currentPage + ' / ' + (pages.length - 2);
-  }
-
-}
-
-function changePage(direction) {
-
-  const nextPage = currentPage + direction;
-
-  if (nextPage < 0 || nextPage >= pages.length) {
-    return;
-  }
-
-  currentPage = nextPage;
-
-  updateBook();
-
-}
-
-function openBook() {
-
-  document.getElementById('storybook').scrollIntoView({
-    behavior: 'smooth'
-  });
-
-  if (currentPage === 0) {
-    changePage(1);
-  }
-
-}
-
-// Keyboard page turning
-document.addEventListener('keydown', event => {
-
-  if (event.key === 'ArrowRight') {
-    changePage(1);
-  }
-
-  if (event.key === 'ArrowLeft') {
-    changePage(-1);
-  }
-
 });
 
-updateBook();
 
-// Background music
-const audio = document.getElementById('birthdayMusic');
-const musicButton = document.getElementById('musicButton');
+// CLOSE PHOTO VIEWER
+function closeViewer() {
 
-async function toggleMusic() {
-
-  if (audio.paused) {
-
-    try {
-
-      await audio.play();
-
-      musicButton.textContent = 'Ⅱ Pause Lover';
-
-    } catch (error) {
-
-      musicButton.textContent = '♫ Music unavailable';
-
-      console.error('Music could not play:', error);
-
-    }
-
-  } else {
-
-    audio.pause();
-
-    musicButton.textContent = '♫ Play Lover';
-
-  }
-
-}
-
-audio.addEventListener('play', () => {
-  musicButton.textContent = 'Ⅱ Pause Lover';
-});
-
-audio.addEventListener('pause', () => {
-  musicButton.textContent = '♫ Play Lover';
-});
-
-// Floating hearts
-function makeHeart() {
-
-  const heart = document.createElement('span');
-
-  heart.className = 'floating-heart';
-
-  heart.textContent = ['♥', '♡', '💗', '💕', '✿'][
-    Math.floor(Math.random() * 5)
-  ];
-
-  heart.style.left = Math.random() * 100 + 'vw';
-
-  heart.style.fontSize =
-    (14 + Math.random() * 22) + 'px';
-
-  heart.style.animationDuration =
-    (6 + Math.random() * 5) + 's';
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 12000);
-
-}
-
-// Send a thousand hearts
-function sendHearts() {
-
-  for (let i = 0; i < 45; i++) {
-    setTimeout(makeHeart, i * 80);
-  }
+  document.getElementById('viewer').style.display = 'none';
 
 }
 
